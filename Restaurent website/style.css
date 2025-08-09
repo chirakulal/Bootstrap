@@ -1,0 +1,40 @@
+
+*{
+    letter-spacing: .03rem;
+    color:var(--black-market);
+}
+
+:root{
+    --white: #fff;
+    --black-market:#231e41;
+    --light-black-market: #6f6f87;
+    --saffron: #f5c332;
+    --dark-gray:#f2f3f5;
+    --light-gray:#f9fafc;
+
+}
+
+/* Navbar stylying */
+
+.navbar-brand{
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: var(--black-market);
+}
+
+.nav-link{
+    color: var(--black-market);
+    font-size: .9rem;
+
+}
+
+.nav-item{
+    padding-inline : 1.5rem ;
+}
+
+
+.fa-bowl-food,
+.active,
+.nav-link:hover{
+    color: var(--saffron) !important;
+}

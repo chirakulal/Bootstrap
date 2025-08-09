@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" 
+          rel="stylesheet" 
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" 
+          crossorigin="anonymous">
+
+          <link rel="stylesheet" href="css/style.css">
+    <title>Watch Store</title>
+
+    <style>
+  .carousel-inner img {
+    height: 500px;         /* Adjust height as needed */
+    object-fit: cover;     /* Ensures the image fills the area without distortion */
+  }
+</style>
+  </head>
+  <body>
+
+    <!-- Header -->
+<!-- Header (add margin to avoid overlap with fixed navbar) -->
+<header class="bg-light py-3" style="margin-top: 56px;">
+  <div class="container d-flex justify-content-center align-items-center">
+    <img src="images/logo.png" alt="Logo" style="height: 50px;" class="me-2">
+    <h1 class="h3 mb-0 fw-bold text-dark">WatchStore</h1>
+  </div>
+</header>
+
+<!-- Fixed Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: #044285;">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Home</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">About Us</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="index.html">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Contact Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">
+            Brand
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Sonata</a></li>
+            <li><a class="dropdown-item" href="#">Casio</a></li>
+            <li><a class="dropdown-item" href="#">Fastrack</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-warning text-dark fw-bold" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<<div class="container my-4">
+  <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Sites-titan-master-catalog/default/dw81c8d3ab/images/promotions/titan/Maritime_II/Titan_Maritime_II_1.jpg" class="d-block w-100" alt="watch1">
+      </div>
+      <div class="carousel-item">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw0a925800/images/Crown_smart.jpg" class="d-block w-100" alt="watch2">
+      </div>
+      <div class="carousel-item">
+        <img src="https://i.pinimg.com/736x/58/fa/30/58fa307aef7edb43b1874a4812eac0f1.jpg" class="d-block w-100" alt="watch3">
+      </div>
+      <div class="carousel-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbBo1C-VAnZK4V3UXuaodCrnKMf_L0elnQLg&s" class="d-block w-100" alt="watch4">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+<!-- Bootstrap JS with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
